@@ -1,0 +1,12 @@
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "dev"
+
+# Optional: Custom domain name
+# domain_name = "your-domain.com"
+
+# CORS Configuration
+cors_allowed_origins = ["*"]
+
+# For production, use specific origins:
+# cors_allowed_origins = ["https://your-domain.com", "https://www.your-domain.com"]
